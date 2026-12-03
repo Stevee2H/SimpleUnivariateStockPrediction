@@ -9,8 +9,11 @@ Given the closing prices of the previous 60 trading days, predict the closing pr
 
 # Data Description
 Source: Yahoo Finance, accessed through the yfinance Python library
+
 Instrument:	ASII.JK (Astra International, Indonesia Stock Exchange)
+
 Period:	2026-01-01 to 2026-12-01
+
 Frequency:	Daily (trading days only)
 Observations:	[N] trading days after removing missing values
 Variable used:	Close (daily closing price, in rupiah)
